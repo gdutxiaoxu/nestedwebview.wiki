@@ -6,11 +6,18 @@
 
 如果你也有相似的问题，可以参考这种思路解决。
 
-## 效果图
+## 实现原理简述
 
-
+讲解之前，我们先来看一下效果图
 
 ![](https://raw.githubusercontent.com/gdutxiaoxu/blog_image/master/22/04/webview%20%E5%B5%8C%E5%A5%97%E6%BB%91%E5%8A%A8.gif)
+
+说到嵌套滑动，很多人第一时间都会想到  CoordinatorLayout  behavior ，但是 webview 本身并不是 NestedScrollChild 的，无法实现。
+
+于是，我们可以自己实现 NestedScrollChild 接口，去实现嵌套滑动。具体的实现原理，可以参照我的这一篇博客。
+
+[【原理篇】WebView 实现嵌套滑动，丝滑般实现吸顶效果，完美兼容 X5 webview](https://github.com/gdutxiaoxu/nestedwebview/wiki/%E3%80%90%E5%8E%9F%E7%90%86%E7%AF%87%E3%80%91WebView-%E5%AE%9E%E7%8E%B0%E5%B5%8C%E5%A5%97%E6%BB%91%E5%8A%A8%EF%BC%8C%E4%B8%9D%E6%BB%91%E8%88%AC%E5%AE%9E%E7%8E%B0%E5%90%B8%E9%A1%B6%E6%95%88%E6%9E%9C%EF%BC%8C%E5%AE%8C%E7%BE%8E%E5%85%BC%E5%AE%B9-X5-webview)
+
 
 
 ## 系统 webview 实现吸顶效果
