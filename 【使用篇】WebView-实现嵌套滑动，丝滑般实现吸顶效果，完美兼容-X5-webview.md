@@ -15,6 +15,13 @@
 
 ## 系统 webview 实现吸顶效果
 
+第一步：引入我的开源库
+
+```
+ implementation("io.github.gdutxiaoxu:nestedwebview:0.22")
+ ```
+ 第二步：借助 CoordinatorLayout  behavior 实现吸顶效果
+
 ```
 <androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -55,7 +62,16 @@
 
 ### 第一种方式
 
+
+
 第一种方式，使用我封装好的 NestedX5WebView，在布局文件中指定 behavior
+
+第一步：引入我的开源库
+
+```
+implementation("io.github.gdutxiaoxu:nestedx5webview:0.22")
+ ```
+ 第二步：借助 CoordinatorLayout  behavior 实现吸顶效果
 
 ```
 <androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -129,6 +145,8 @@
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>
 ```
+
+代理 X5 webview 相关的触摸事件
 
 ```
         val x5CallBackClient = X5CallBackClient(webView.view, webView)
